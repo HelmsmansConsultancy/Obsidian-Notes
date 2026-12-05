@@ -23,7 +23,42 @@ Like all open source, that is the money that went into proper and corrrect docum
 	- Using vim
 	- Udemy https://www.udemy.com/course/lpic-1-linux-administrator-101-500/
 - Install [[Kubernetes]]
-	- Rancher
+	- Rancher Desktop https://rancherdesktop.io/
+		- Tmux
+		- Vim or nvim
+	```
+" Ensure Vim uses filetype plugins
+filetype plugin on
+
+" Enable indentation
+filetype indent on
+
+" Set the default indentation to 2 spaces for all files
+set tabstop=2
+set softtabstop=2
+set shiftwidth=2
+set expandtab
+
+" Highlight trailing whitespace in all files
+autocmd BufRead,BufNewFile * match Error /\s\+$/
+
+" Enable auto-indentation
+set autoindent
+
+" Turn on syntax highlighting
+syntax on
+
+" Set backspace so it acts more intuitively
+set backspace=indent,eol,start
+```
+		- kubectl
+	```
+alias k='kubectl'
+source /etc/bash_completion # not needed on macos
+source <(kubectl completion bash)
+complete -o default -F __start_kubectl k
+```
+		- k9s
 	- Udemy https://www.udemy.com/course/kubernetes-masterclass-for-beginners/
 - Study [[AI]]
 	- etc...
