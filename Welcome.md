@@ -19,13 +19,21 @@ Like all open source, that is the money that went into proper and corrrect docum
 	- Finish Docker refresher https://www.udemy.com/course/docker-kubernetes-the-practical-guide/
 	- Get into AI meeting
 	- Udemy 
+- Install Homebrew
+	- Script: /bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+	- PKG package install https://github.com/Homebrew/brew/releases/tag/7.0.19
+	- Which shell are you using? echo $0 
+		zsh / bash / sh
+		zsh: ~/.zprofile 
 - Get Linux as base
 	- Using vim
 	- Udemy https://www.udemy.com/course/lpic-1-linux-administrator-101-500/
 - Install [[Kubernetes]]
 	- Rancher Desktop https://rancherdesktop.io/
-		- Tmux
-		- Vim or nvim
+		- Tmux: `brew install tmux`
+		- Vim or nvim: Vim zit al in MacOS
+		- kubectl: brew install kubectl
+		- k9s: brew install k9s
 	```
 " Ensure Vim uses filetype plugins
 filetype plugin on
