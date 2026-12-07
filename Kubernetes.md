@@ -50,3 +50,6 @@ complete -o default -F __start_kubectl k
 - Study [[AI]]
 	- etc...
     
+
+ECS vs EKS
+![[Screenshot 2026-12-07 at 22.39.55.png]]
