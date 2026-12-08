@@ -6,6 +6,7 @@ Kubernetes concepts:
 - [[kubectl]]
 - 
 
+https://www.udemy.com/course/docker-mastery/learn/lecture/38001224?start=0#overview
 
 Install Kubernetes: 
 	- Rancher Desktop https://rancherdesktop.io/
