@@ -7,7 +7,7 @@ Like all open source, that is the money that went into proper and corrrect docum
 - Install [[Obsidian]]
 - Finish [[Docker]] refresher
 - Install [[Homebrew]]
-- Get [[Linux]] as base
+- Get [[Linux]] as base. Study [[Bash]] for general programming
 - Install [[Kubernetes]]
 	- Rancher Desktop https://rancherdesktop.io/
 		- Tmux: `brew install tmux`
