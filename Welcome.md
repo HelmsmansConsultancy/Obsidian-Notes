@@ -14,6 +14,8 @@ Like all open source, that is the money that went into proper and corrrect docum
 		- Vim or nvim: Vim zit al in MacOS
 		- kubectl: brew install kubectl
 		- k9s: brew install k9s
+- Follow [[CubeKraft]]
+- 
 	```
 " Ensure Vim uses filetype plugins
 filetype plugin on
