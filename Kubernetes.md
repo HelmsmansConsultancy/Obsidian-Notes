@@ -6,6 +6,10 @@ Kubernetes concepts:
 - [[kubectl]]
 - 
 
+Kubernetes books
+- [[Manning Kubernetes in Action 2nd]]
+- 
+
 https://www.udemy.com/course/docker-mastery/learn/lecture/38001224?start=0#overview
 
 Install Kubernetes: 
