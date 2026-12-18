@@ -1,6 +1,6 @@
 
 AI Agent books
-- Manning AI Agents inAction
+- [[Manning AI Agents inAction]]
 - 
 
 
