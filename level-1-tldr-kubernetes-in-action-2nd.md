@@ -1,4 +1,4 @@
-# Kubernetes in Action, Second Edition — Level 1 extract (TL;DR)
+	# Kubernetes in Action, Second Edition — Level 1 extract (TL;DR)
 
 *Marko Lukša and Kevin Conner, Manning. Personal study notes: one or two sentences per chapter, written in my own words.*
 
