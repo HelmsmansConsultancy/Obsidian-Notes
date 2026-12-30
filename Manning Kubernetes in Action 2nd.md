@@ -1,3 +1,8 @@
+
+![[kubernetes-in-action-cover.png|463]]
+
+
+
 Extracts:
 - [[level-1-tldr-kubernetes-in-action-2nd]]
 - [[level-2-executive-summary-kubernetes-in-action-2nd]]

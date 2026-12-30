@@ -1,3 +1,6 @@
+
+![[vibe-engineering-cover.jpeg|468]]
+
 Extracts:
 - [[level-1-tldr-vibe-engineering]]
 - [[level-2-executive-summary-vibe-engineering]]

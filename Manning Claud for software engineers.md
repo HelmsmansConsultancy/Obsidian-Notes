@@ -1,3 +1,7 @@
+
+![[claud-for-software-engineers-cover.png|519]]
+
+
 Extracts:
 - [[level-1-tldr-claud-for-software-engineers]]
 - [[level-2-executive-summary-claud-for-software-engineers]]
