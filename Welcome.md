@@ -1,5 +1,8 @@
 Welcome to Kubernetes study.
 
+Book Extracts:
+List of [[Manning book extracts]]
+
 The hardest first step is getting the Obsidian Note taking and storing app working.
 
 Like all open source, that is the money that went into proper and corrrect documentation.

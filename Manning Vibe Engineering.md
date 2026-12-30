@@ -1,0 +1,10 @@
+Extracts:
+- [[level-1-tldr-vibe-engineering]]
+- [[level-2-executive-summary-vibe-engineering]]
+- [[level-3-key-concepts-vibe-engineering]]
+- [[level-4-detailed-digest-vibe-engineering]]
+- 
+
+
+
+
