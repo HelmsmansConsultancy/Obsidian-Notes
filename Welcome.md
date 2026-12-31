@@ -8,6 +8,7 @@ The hardest first step is getting the Obsidian Note taking and storing app worki
 Like all open source, that is the money that went into proper and corrrect documentation.
 
 - Install [[Obsidian]]
+- Integrate with [[Claude AI]]
 - Finish [[Docker]] refresher
 - Install [[Homebrew]]
 - Get [[Linux]] as base. Study [[Bash]] for general programming
