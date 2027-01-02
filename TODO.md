@@ -4,6 +4,8 @@
 Things todo:
 - Maintain view on https://www.futurepedia.io/dashboard
 - AlgoLab https://portal.strategyquant.com/member/courses/algolab-2026
+- Coursera: year https://www.coursera.org/courseraplus
+		![[Screenshot 2027-01-02 at 16.49.57.png]]
 - Challenges:
 	  https://checkout.icfunded.com/products?aff=rene - https://www.youtube.com/watch?v=sXYkHJ4Kv60
 - [[Claude AI]] Badges -> Get them, first 1 then work up to 19 + 8, now 3 of 27
