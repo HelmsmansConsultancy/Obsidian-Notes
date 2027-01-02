@@ -25,6 +25,12 @@ Claud AI Badges:
 	  Use Claude Code on your codebase, so tasks that took an afternoon can fit in one session.
 - [[claude-academy-badge-claude-platform-101.pdf]]
 	  Build Claude into your product, from your first API call to an agent that works on its own.
+- Introduction to subagents
+	  Delegate tasks to subagents in Claude Code, so your main conversation stays focused.
+- [[claude-academy-badge-introduction-to-model-context-protocol]]
+	  Build MCP servers and clients from scratch with the Python SDK, covering the three core primitives—tools, resources, and prompts—that connect Claude to external services.
+- claude code in action
+	  Set up Claude Code so it can work for hours on its own, and learn how to check the result.
 - xxx
 - xx
 - x
