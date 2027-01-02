@@ -29,6 +29,8 @@ Claud AI Badges:
 	  Delegate tasks to subagents in Claude Code, so your main conversation stays focused.
 - [[claude-academy-badge-introduction-to-model-context-protocol]]
 	  Build MCP servers and clients from scratch with the Python SDK, covering the three core primitives—tools, resources, and prompts—that connect Claude to external services.
+- [[claude-academy-badge-build-an-mcp-server]]
+	  Connect Claude to an API so that Claude can look up information and take actions for you and your team.
 - claude code in action
 	  Set up Claude Code so it can work for hours on its own, and learn how to check the result.
 - xxx
